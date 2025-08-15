@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	<title>Table</title>
+	<script type="text/javascript">
+	
+	function User()
+	{
+	this.user_name
+	this.address
+	this.pno
+	this.email
+	this.eq
+	this.age
+	}
+	function display()
+	{
+	var newUser= new User()
+	newUser.user_name=document.getElementById("name_input").value
+	newUser.address=document.getElementById("add_input").value
+	newUser.pno=document.getElementById("phn_input").value
+	newUser.email=document.getElementById("eml_input").value
+	newUser.eq=document.getElementById("eq_input").value
+	newUser.age=document.getElementById("age_input").value
+	
+	document.getElementById("name_output").innerHTML=newUser.user_name
+	document.getElementById("add_output").innerHTML=newUser.address 
+	document.getElementById("phn_output").innerHTML=newUser.pno
+	document.getElementById("eml_output").innerHTML=newUser.email
+	document.getElementById("eq_output").innerHTML=newUser.eq
+	document.getElementById("age_output").innerHTML=newUser.age
+	
+	document.getElementById("name_input").value=""
+	document.getElementById("add_input").value=""
+	document.getElementById("phn_input").value=""
+	document.getElementById("eml_input").value=""
+	document.getElementById("eq_input").value=""
+	document.getElementById("age_input").value=""
+	}
+	</script>
+	</head>
+	<body>
+		<form>
+			<lable>Name: </lable>
+			<input type="text" id="name_input"></Input>
+			<br>
+			<Label> Address: </Label>
+			<input type="text" Id="add_input"></input>
+			<br>
+			<lable>Phone Number: </lable>
+			<input type="number" id="phn_input"></Input>
+			<br>
+			<lable>Email ID: </lable>
+			<input type="email" id="eml_input"></Input>
+			<br>
+			<lable>Educational Qualification: </lable>
+			<input type="text" id="eq_input"></Input>
+			<br>
+			<lable>Age: </lable>
+			<input type="text" id="age_input"></Input>
+			<br>
+			<input type="button" value="Submit" onCLiCk="display()"></input>
+			<br>
+		</form>
+		<table border="1"> 
+				<tr>
+				<td>Name: </td>
+				<td id="name_output"> </td>
+				</tr>
+				<tr>
+				<td>Address: </td>
+				<td id="add_output"> </td>
+				</tr>
+				<tr>
+				<td>Phone Number: </td>
+				<td id="phn_output"> </td>
+				</tr>
+				<tr>
+				<td>Email: </td>
+				<td id="eml_output"> </td>
+				</tr>
+				<tr>
+				<td>Educational Qualification: </td>
+				<td id="eq_output"> </td>
+				</tr>
+				<tr>
+				<td>Age: </td>
+				<td id="age_output"> </td>
+				</tr>
+				
+		</table>
+	</body>
+</html>

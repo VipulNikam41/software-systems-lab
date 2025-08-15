@@ -1,0 +1,1 @@
+sed 's/ //g' $1 | sed 's/[0 -9]/\t&/' | sed 's/[A -Z]/\t&/' | sed 's/[a -z]/\t&/' | sed 's/\t//'

@@ -1,0 +1,26 @@
+For HTML :
+ 
+Quick introduction on html:
+https://en.wikipedia.org/wiki/HTML 
+ 
+ 
+Online tutorial:
+https://www.w3schools.com/html/
+ 
+ 
+Authoritative :
+https://www.w3.org/TR/html/ 
+ 
+ 
+For Document Object Model (DOM)  
+https://www.w3.org/TR/dom/ 
+https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction
+https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model
+------------------------------------------ 
+For Javascript :
+ 
+Online tutorial:
+https://www.w3schools.com/js/
+--------------------------------------------
+General Articles
+https://slate.com/technology/2018/10/internet-social-media-sf-lovers-arpanet.html

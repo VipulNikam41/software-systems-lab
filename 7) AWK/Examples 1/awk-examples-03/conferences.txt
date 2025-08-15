@@ -1,0 +1,5 @@
+LICS	Logic in Computer Science
+ATVA	Automated Technology for verification and Analysis
+LATA	Language and Automata Theory and Applications 
+PN	Petri nets
+POPL	Principles of Programming Languages

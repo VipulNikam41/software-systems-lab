@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Search</title>
+</head>
+<body>
+	<script type="text/javascript">
+	function addwrd(meaning) 
+		{
+			var x = document.getElementById("input").value
+			var y = document.getElementById("inputm").value
+			words.push(x);
+			meaning.push(y);
+		}
+
+	</script>
+
+	<form action="q1.html" method="GET" id="form2" onsubmit="addwrd()">
+	ENTER TEXT :<input type ="text" name="input" id="input" PLACEHOLDER="Enter Word To Search"><br>
+	ENTER MEANING :<input type ="text" name="inputm" id="inputm" PLACEHOLDER="Enter Meaning"><br>
+		<input type="submit" value="Submit">
+	</form>
+
+
+</body>

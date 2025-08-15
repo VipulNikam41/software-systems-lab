@@ -1,0 +1,7 @@
+Task 1 : touch abc1.txt
+
+Task 2 : ls | cat > abc1.txt
+
+Task 3 : pwd >> abc1.txt
+
+Task 4 : cat abc1.txt

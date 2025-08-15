@@ -1,0 +1,9 @@
+Task 1 : ls | wc -l > count.txt 
+--> No. of files in Directaries
+
+Task 2 : echo -e "orange \npeach \ncherry" | sort > fruit
+--> adds "X" (between double Inverted Commas) in file and "Sort" Sort
+lines in alphabetical order
+
+Task 3 : echo -e "orange \npeach as\ncherry" | sort -r  > fruit
+--> -r will reverse the order

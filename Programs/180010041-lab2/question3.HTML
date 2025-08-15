@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+ 	<head>
+ 		<title>gcd1</title>
+ 		<script type="text/javascript"> 
+ 	 	function pal()
+ 	 	{
+ 			  frm=document.getElementById("form1")
+			  elem1=frm.elements[0]
+			  elem2=frm.elements[1]
+			  x=Number(elem1.value)
+
+			  y=Number(elem2.value)
+			  while(y) {
+			    var t = y;
+			    y = x % y;
+			    x = t;
+			  }
+			  document.write(x)
+		}
+
+ 	 	
+
+ 	 </script>
+ 	</head>
+ 	<body>
+ 		<form id="form1" onsubmit="pal()">
+ 		<h1>CHECK GCD OF NUMBERS </h1>
+ 		 Enter Number 1: <input type="Number" id="a" >
+ 		 <br>
+ 		 Enter Number 2: <input type="number" id="b" >
+ 		 <br>
+ 		 <input type="submit" value ="calculate gcd!!">
+ 		</form>
+ 	<br>
+ 	 <br>
+ 	</body>
+ </html>

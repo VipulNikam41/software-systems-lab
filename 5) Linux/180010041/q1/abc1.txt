@@ -1,0 +1,4 @@
+abc1.cpp
+abc1.txt
+a.out
+/home/user/180010041/q1

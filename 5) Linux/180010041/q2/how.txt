@@ -1,0 +1,7 @@
+Task 1 : cat > abc2.txt
+
+Task 2 :cat >/>> abc2.txt
+
+Task 3 :cat >/>> abc1.txt
+
+Task 4 :cat abc2.txt >> abc1.txt

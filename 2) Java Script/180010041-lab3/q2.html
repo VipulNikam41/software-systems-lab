@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>frequent character</title>
+</head>
+<body>
+	<script type="text/javascript">
+		function string()
+		{
+			var x = document.getElementById("input").value
+			var n = x.length
+			var count=0;
+			var mxm =0;
+			var y;
+			for(i=0;i<n;i+=2)
+			{
+				for(j=0;j<n;j+=2)
+				{
+					if(x[i] == x[j]){
+						count++;
+					}
+				}
+					if(count>mxm){
+						mxm = count;
+						y = x[i];
+					}
+					count = 0;
+			}
+			alert("Most Frequent character: '"+y+":' "+mxm)
+		}
+	</script>
+	<form id="string" onsubmit="string()">
+	ENTER TEXT HERE:<input type ="text" name="input" id="input" PLACEHOLDER="enter char's(with ',')"><br>
+		<input type="submit" value="check!!">
+	</form>
+
+</body>
+</html>

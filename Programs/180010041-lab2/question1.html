@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>License</title>
+		<script type="text/javascript">
+		function check()
+		{
+			var elg = document.getElementById("value1").value;
+			if((elg>18) && (elg<100)){document.write("hi there")}
+			else{alert("error")}
+		}
+		</script>
+	</head>
+	<body>
+		<form onsubmit="check()">Age
+		<input type="number" id="value1" name="value">
+		<br>
+		<input type="submit" value="Check"> </form>
+	</body>
+</html>	

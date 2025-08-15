@@ -1,0 +1,29 @@
+echo $1 |
+awk '# romanum -- convert number 1-10 to roman numeral
+# define numerals as list of roman numerals 1-10
+ 
+BEGIN {
+       ####  create array named numerals from list of roman numerals
+       ####  split("I,II,III,IV,V,VI,VII,VIII,IX,X", numerals,",")
+
+       #### instead we can use array roman and use it in split
+       ####function.
+       roman="I,II,III,IV,V,VI,VII,VIII,IX,X"
+       split(roman, numerals,",")
+
+}
+ 
+### look for number between 1 and 10
+  $1 > 0 && $1 <= 10 {
+     #### print specified element
+	print numerals[$1]
+	exit
+}
+ 
+{
+	print "invalid number"
+	exit
+}'
+ 
+ 
+ 

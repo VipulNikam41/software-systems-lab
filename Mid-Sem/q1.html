@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Search</title>
+</head>
+<body>
+	<script type="text/javascript">
+		var words = ["vipul"]
+		var meaning = ["It Is Programers Name"]
+
+		function srch(count,x,flag) 
+		{
+			for(i=0;i<count;i+=2)
+			{
+				if(x==words[i])
+				{
+					alert("Meaning: "+meaning[i])
+					flag = 1
+					return flag
+				}
+			}
+		}
+
+		function takedata() 
+		{
+			var count=1
+			var flag =0
+  			var x = document.getElementById("input").value
+ 			if (x == "") 
+			{
+    				alert("Name must be filled out");
+    				return false;
+  			}
+			else 
+			{   
+				flag=srch(count,x,flag)
+				if (flag==0)
+				{
+					alert("Word Not Exist");
+					words.push(x);
+					addwrd(meaning);	
+					count++;
+				}
+			}
+
+			alert("words: "+words+"Meaning: "+meaning)
+		}
+	</script>
+	<form id="string" onsubmit="takedata()">
+		ENTER TEXT :<input type ="text" name="input" id="input" PLACEHOLDER="Enter Word To Search"><br>
+		<input type="submit" value="Search">
+	</form>
+	<a href="q1r.html">add</a>
+</a>
+</body>
+</html>

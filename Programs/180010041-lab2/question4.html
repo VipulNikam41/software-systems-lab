@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>fibo</title>
+
+<script type="text/javascript">
+        
+	function calculate() 
+	{
+		frm = document.getElementById("form1");
+		        elem1 = frm.elements[0]
+                x=  Number (elem1.value)
+                y=0;
+                z=1;
+                document.write(y+"<br>");
+                document.write(z+"<br>");
+                for(i=0;i<x-2;i++)
+                {
+                	var t=z;
+                	z=z+y;
+                	y=t;
+
+                	document.write(z+ "<br>");
+                }
+
+
+	}
+</script>
+</head>
+<body>
+	<form Id="form1" onsubmit="calculate()">
+		Number: <br>
+		 <input type="text" name="v1">
+		<br><br>
+		<input type="submit" value="Calculate!"> 
+	</form>
+</body>
+</html>

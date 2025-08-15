@@ -1,0 +1,1 @@
+sed = $1 | sed 'N;s/\n/) /' | sed 's/^//' > output.txt

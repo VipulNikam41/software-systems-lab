@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+ 	<head>
+ 		<title>palendrome</title>
+ 		<script type="text/javascript"> 
+ 	 	function pal() 
+ 	 	{
+ 	 		var x=document.getElementById("a").value; 
+ 	 		var y=document.getElementById("b").value;
+ 	 		//var z=document.getElementById("c").value;
+ 	 		var j=0; 
+ 	 		for(i=1; i <x;i++) 
+ 	 			{
+ 	 				p=x%i;
+ 	 				if(p==0)
+ 	 				{
+ 	 					d[j]=i;
+ 	 					j++;
+ 	 				}
+ 	 			} 
+ 	 		var	s=0; 
+ 	 		for(k=1;k<y;k++) 
+ 	 			{
+ 	 				p=y%j;
+ 	 				if(p==0)
+ 	 				{
+ 	 					n[s]=i;
+ 	 					s++;
+ 	 				}
+ 	 			} 
+ 	 		for(i=0; i <j;i++) 
+ 	 			{
+ 	 				for(k=0;k<s;k++) 
+ 	 				{
+ 	 					if(d[i]==n[s])
+ 	 						{
+ 	 							c=d[i];
+ 	 							break;
+ 	 						}
+ 	 				}
+ 	 			}
+ 	 	}
+ 	 	alert(c);
+
+ 	 </script>
+ 	</head>
+ 	<body>
+ 		<h1>CHECK GCD OF NUMBERS </h1>
+ 		 Enter Number 1: <input type="Number" id="a" >
+ 		 <br>
+ 		 Enter Number 2: <input type="number" id="b" >
+ 	<br>
+ 	<input type="submit" onclick="pal()">
+ 	 <br>
+ 	</body>
+ </html>
